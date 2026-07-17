@@ -1,8 +1,13 @@
 # Gerador de Letras Diferentes
 
+**Desenvolvido e mantido por**:
+
+https://fontesletrasdiferentes.com.br/
+
 Transforme textos comuns em estilos incríveis com o **Gerador de Letras Diferentes**. Crie fontes Unicode personalizadas para biografias, legendas, mensagens e apelidos de jogos em apenas um clique.
 
 Ideal para destacar seu perfil no **Instagram**, **TikTok**, **WhatsApp**, **Facebook**, **Discord**, **X (Twitter)** e jogos como **Free Fire** e **PUBG**.
+
 
 ---
 
