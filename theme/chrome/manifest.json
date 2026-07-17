@@ -1,0 +1,88 @@
+{
+  "manifest_version": 3,
+  "name": "Amethyst & Pearl Minimalist",
+  "version": "1.0.0",
+  "description": "A minimalist purple and white browser theme with high-contrast tab borders.",
+  "icons": {
+    "128": "icon128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [
+        157,
+        89,
+        255
+      ],
+      "frame_inactive": [
+        210,
+        190,
+        255
+      ],
+      "toolbar": [
+        157,
+        89,
+        255
+      ],
+      "toolbar_text": [
+        255,
+        255,
+        255
+      ],
+      "toolbar_button_icon": [
+        255,
+        255,
+        255
+      ],
+      "tab_text": [
+        255,
+        255,
+        255
+      ],
+      "tab_background_text": [
+        230,
+        220,
+        255
+      ],
+      "tab_background_separator": [
+        255,
+        255,
+        255
+      ],
+      "tab_border": [
+        255,
+        255,
+        255
+      ],
+      "tab_line": [
+        255,
+        255,
+        255
+      ],
+      "toolbar_top_separator": [
+        255,
+        255,
+        255
+      ],
+      "toolbar_field": [
+        255,
+        255,
+        255
+      ],
+      "toolbar_field_text": [
+        11,
+        19,
+        38
+      ],
+      "ntp_background": [
+        157,
+        89,
+        255
+      ],
+      "ntp_text": [
+        255,
+        255,
+        255
+      ]
+    }
+  }
+}

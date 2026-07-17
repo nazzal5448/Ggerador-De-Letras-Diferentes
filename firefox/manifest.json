@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Fancy Fonts Generator",
+  "version": "1.0.0",
+  "description": "Generate stylish Unicode text for your social media bios, posts, and messages instantly.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "fancyfontsgenerator@digitalatelier.com",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

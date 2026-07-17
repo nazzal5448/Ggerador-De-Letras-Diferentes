@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <div class="header">
+    <div class="brand">
+      <div class="logo">✨</div>
+      <div class="title-container">
+        <h1>Fancy Fonts</h1>
+        <p>Unicode Font Generator</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Input Box Section -->
+  <div class="input-section">
+    <div class="textarea-wrapper">
+      <textarea id="inputText" placeholder="Type here to style text..." maxlength="200" rows="2"></textarea>
+      <div class="input-footer">
+        <span class="char-counter"><span id="charCount">0</span>/200</span>
+        <button id="clearBtn" class="clear-button">✕ Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search / Statistics Row -->
+  <div class="search-section">
+    <div class="search-wrapper">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchBar" placeholder="Search styles (e.g. bold, gothic)...">
+    </div>
+    <div class="stats-row">
+      <span class="badge">Showing <span id="visibleCount">94</span> of 94 styles</span>
+    </div>
+  </div>
+
+  <!-- Grid of Styles -->
+  <div class="grid-container" id="grid">
+    <!-- Card elements injected dynamically by popup.js -->
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">✓ Copied to clipboard!</div>
+
+  <!-- Back to Top Button -->
+  <button id="bttBtn" class="btt-button" title="Back to top">↑</button>
+
+  <!-- JS Files -->
+  <script src="fonts.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
