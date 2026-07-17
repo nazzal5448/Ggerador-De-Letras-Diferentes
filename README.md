@@ -110,21 +110,21 @@ Disponível para os principais navegadores.
 ### Google Chrome
 
 👉 **Instalar:**  
-(Gerador De Letras Diferentes Extensao)[https://chromewebstore.google.com/detail/fancy-fonts-generator/fhibhhjjbobaifbnlaeanplefoibhegj]
+[Gerador De Letras Diferentes Extensao](https://chromewebstore.google.com/detail/fancy-fonts-generator/fhibhhjjbobaifbnlaeanplefoibhegj)
 
 ---
 
 ### Mozilla Firefox
 
 👉 **Instalar:**  
-(Gerador De Letras Diferentes Extensao)[https://addons.mozilla.org/en-US/firefox/addon/fancy-fonts-generator/]
+[Gerador De Letras Diferentes Extensao](https://addons.mozilla.org/en-US/firefox/addon/fancy-fonts-generator/)
 
 ---
 
 ### Microsoft Edge
 
 👉 **Instalar:**  
-(Gerador De Letras Diferentes Extensao)[]
+[Gerador De Letras Diferentes Extensao]()
 
 ---
 
